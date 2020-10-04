@@ -5,5 +5,8 @@ Please, feel free to send your [questions](https://github.com/Dreller/dreller-ph
 ## Transactions
 - [Get recent transactions](https://github.com/Dreller/dreller-php-paypal/wiki/Transaction-search-(current))
 
+###Other utilities for transactions
+ - [Translate Event Codes](https://github.com/Dreller/dreller-php-paypal/wiki/Transaction-Event-Codes)
+
 ## Orders
 - [Get order details from its ID](https://github.com/Dreller/dreller-php-paypal/wiki/Order-details)
